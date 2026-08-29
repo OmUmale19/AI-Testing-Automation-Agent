@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 import Provider from './provider';
 
 export const metadata: Metadata = {
-  title: "Next.js Premium Startup Boilerplate",
-  description: "Created using the ultimate interactive Next.js stack generator CLI.",
+  title: "AI Test Code Agent",
+  description: "AI Test Code Agent is a platform that helps you generate automated test suites for your web applications.",
 };
 
 export default function RootLayout({
